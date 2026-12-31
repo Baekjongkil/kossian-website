@@ -1,8 +1,45 @@
-<?xml version='1.0' encoding='UTF-8'?>
+<?xml version='1.0' encoding='utf-8'?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://www.kossian.co/</loc></url>
-  <url><loc>https://www.kossian.co/ru/</loc></url>
-  <url><loc>https://www.kossian.co/en/</loc></url>
-  <url><loc>https://www.kossian.co/ru/parts/</loc></url>
-  <url><loc>https://www.kossian.co/ru/parts/horyong/</loc></url>
-<url><loc>https://www.kossian.co/ru/parts/drilling/</loc></url><url><loc>https://www.kossian.co/ru/parts/drilling/soosan/</loc></url><url><loc>https://www.kossian.co/ru/parts/drilling/junjin/</loc></url><url><loc>https://www.kossian.co/id/</loc></url><url><loc>https://www.kossian.co/id/parts/soosan/</loc></url><url><loc>https://www.kossian.co/id/parts/junjin/</loc></url></urlset>
+  <url>
+    <loc>https://www.kossian.co/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/en/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/parts/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/parts/horyong/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/parts/drilling/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/parts/drilling/soosan/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/ru/parts/drilling/junjin/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/id/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/id/parts/soosan/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/id/parts/junjin/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/en/parts/drilling/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/en/parts/drilling/soosan/</loc>
+  </url>
+  <url>
+    <loc>https://www.kossian.co/en/parts/drilling/junjin/</loc>
+  </url>
+</urlset>
