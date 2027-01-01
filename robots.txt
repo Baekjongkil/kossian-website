@@ -2,3 +2,4 @@ User-agent: *
 Allow: /
 
 Sitemap: https://www.kossian.co/sitemap.xml
+#DaumWebMasterTool:b0342f8308a1247c3a54b3b450c51e4683eeaedb6a4a2e1d345605c9557da5f7:gD6Qq02aVyM6vn8lYCkg4g==
